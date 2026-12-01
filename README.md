@@ -1,2 +1,5 @@
 # Advent-of-Code-2026
-My solutions for AoC2026
+
+This year is my second year attempting Advent of Code. Last year I did everything in C++ and, while late on some of the challenges, I was ultimately able to get 21/24 stars. Might get more later if I can think of solutions, but a new December is upon us, and this year I will be writing my code in Rust. If you want to try this yourself, you can do so at https://adventofcode.com/
+
+Another thing I'm doing differently this year is that I've decided to use different terminology for my things. I am a fan of dubstep and other adjacent genres of music, and I felt like using some dubstep terminology for specific things would be fun. For those unfamiliar with Advent of Code, each challenge has two parts; in this repository, I will use the term "VIP" (meaning "variation in production") to refer to the second part of each challenge. Additionally, each challenge comes with a smaller data set to use for testing; I have decided to refer to these as "demos". In music, a demo is an early version of a track that may be used in an ID showcase or sent to a label as proof of concept; these may be finished, or they may be rougher drafts that are refined later.
